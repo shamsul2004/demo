@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Slider</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .slider::-webkit-scrollbar {
+      display: none;
+    }
+
+    .product-card {
+      flex: 0 0 33.33%;
+      scroll-snap-align: start;
+      background: #fff;
+      border-radius: 20px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      width: 350px;
+      font-size: 14px;
+      display: flex;
+      flex-direction: column;
+      height: 550px;
+
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 10px;
+      height: 200px;
+      object-fit: contain;
+      background: #fff;
+    }
+    .product-card img:hover {
+      transform: scale(1.09);
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+      color: #555;
+      margin: 5px 0;
+      width: 100%;
+    }
+
+    table {
+            width: 100%;
+            margin-top: auto;
+            border-collapse: collapse;
+            font-size: 12px;
+            height: 100px;
+        }
+
+        th, td {
+            padding: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #f1f1f1;
+            text-align: left;
+            width: 40%;
+        }
+
+        .nav-btn {
+           background: #fc815b;
+           color: #fff;
+           border: none;
+           padding: 10px 18px;
+           margin: 5px;
+           border-radius: 6px;
+           cursor: pointer;
+           font-size: 14px;
+        }
+
+    .nav-btn:hover {
+     background: #cc4c10;
+     }
+
+  </style>
+</head>
+
+<body>
+
+<h1>Products  1. ESCs</h1>
+
+<div style="text-align:center; margin-bottom:15px;">
+  <button onclick="prevSlide()" class="nav-btn">⬅ Prev</button>
+  <button onclick="nextSlide()" class="nav-btn">Next ➡</button>
+</div>
+<div class="slider" id="slider">
+
+<div class="product-card">
+    <h3>1. RD A-Series ESC 60A</h3>
+    <p>It is an ESC (Electronic Speed Controller) used in drones and machines.It is the “brain” that controls how fast your motor runs. A medium-power motor controller that provides smooth, efficient, and safe control for drone motors</p>
+    <img src="images/Q-Series-_-product.png 1.png" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>4S - 12S </td></tr>
+        <tr><th>Continuous Current</th><td>60A</td></tr>
+        <tr><th>Control Algorithm</th><td>FOC</td></tr>
+        <tr><th>Weight</th><td>28g</td></tr>
+        <tr><th>Dimensions</th><td>83mm x 30mm x 21mm</td></tr>
+        <tr><th>Current Sensing</th><td>Yes</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM</td></tr>
+        <tr><th>Waterproof Rating</th><td>IP56</td></tr>
+        <tr><th>Max Operating Temperature</th><td>NA</td></tr>
+      </table>
+  </div>
+
+  <div class="product-card">
+    <h3>2. RD A-Series ESC 150A</h3>
+    <p>An ESC device that controls very powerful motors safely and smoothly. A high-power ESC designed for largr drones, providing smooth, and efficient motor control.</p>
+    <img src="images/2.png" alt="ESC">
+    <h2>Technical Specifications</h2>
+      <table>
+        <tr><th>Voltage Range</th><td>12S - 16S</td></tr>
+        <tr><th>Continuous Current</th><td>150A</td></tr>
+        <tr><th>Control Algorithm</th><td>FOC</td></tr>
+        <tr><th>Weight</th><td>TBD</td></tr>
+        <tr><th>Dimensions</th><td>TBD</td></tr>
+        <tr><th>Current Sensing</th><td>Yes</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM, DSHOT300</td></tr>
+        <tr><th>Waterproof Rating</th><td>IP57</td></tr>
+        <tr><th>Max Operating Temperature</th><td>100°C</td></tr>
+
+    </table>
+  </div>
+
+  <div class="product-card">
+    <h3>3. RD A-Series ESC 120A</h3>
+    <p>An ESC device tha controls how fast and smooth a powerful motor runs without overheating. A high-power ESC designed for advanced drones, offering strong, smooth, and efficient motor control.</p>
+    <img src="images/3.png" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>12s - 16s</td></tr>
+        <tr><th>Continuous Current</th><td>12A</td></tr>
+        <tr><th>Control Algorithm</th><td>FOC</td></tr>
+        <tr><th>Weight</th><td>TBD</td></tr>
+        <tr><th>Dimensions</th><td>TBD</td></tr>
+        <tr><th>Current Sensing</th><td>Yes</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM, DSHOT300</td></tr>
+        <tr><th>Waterproof Rating</th><td>IP57</td></tr>
+        <tr><th>Max Operating Temperature</th><td>100°C</td></tr>
+
+    </table>
+  </div>
+
+  <div class="product-card">
+    <h3>4. RD Q-Pro ESC 75A</h3>
+    <p>A powerful and reliable ESC used in professional drone setups. A high-performance 75A ESC designed for offering reliable, smooth, and efficient motor control.</p>
+   <img src="images/4.jpg.jpeg" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>4S - 14s</td></tr>
+        <tr><th>Continuous Current</th><td>75A</td></tr>
+        <tr><th>Control Algorithm</th><td>NA</td></tr>
+        <tr><th>Weight</th><td>153 grams</td></tr>
+        <tr><th>Dimensions</th><td>89mm x 40mm x 26mm</td></tr>
+        <tr><th>Current Sensing</th><td>Yes</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM, DSHOT300</td></tr>
+        <tr><th>Waterproof Rating</th><td>IP56</td></tr>
+        <tr><th>Max Operating Temperature</th><td>90°C</td></tr>
+
+    </table>
+  </div>
+
+  <div class="product-card">
+    <h3>5. RD T-Pro ESC 65A</h3>
+    <p>An ESC device that controls motors smoothly and safely, even during long use. It is mainly designed for stable and long-duration performance in advanced drones. </p>
+    <img src="images/5.png" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>4S - 14S LiPo</td></tr>
+        <tr><th>Continuous Current</th><td>65A</td></tr>
+        <tr><th>Control Algorithm</th><td>NA</td></tr>
+        <tr><th>Weight</th><td>135 grams</td></tr>
+        <tr><th>Dimensions</th><td>79mm x 38mm x 24mm</td></tr>
+        <tr><th>Current Sensing</th><td>NA</td></tr>
+        <tr><th>Communication Protocols</th><td>NA</td></tr>
+        <tr><th>Waterproof Rating</th><td>IP56</td></tr>
+        <tr><th>Max Operating Temperature</th><td>NA</td></tr>
+
+    </table>
+  </div>
+
+  <div class="product-card">
+    <h3>6. RD T-Series V2 ESC 55A 12S</h3>
+    <p>It is a strong and advanced ESC that works smoothly even for long time without overheating. It is an advanced 55A ESC with 12S support, designed for smooth, efficient, and high-voltage drone performance.</p>
+    <img src="images/6.jpg.jpeg" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>4S - 12S LiPo</td></tr>
+        <tr><th>Continuous Current</th><td>55A</td></tr>
+        <tr><th>Control Algorithm</th><td>NA</td></tr>
+        <tr><th>Weight</th><td>44 grams</td></tr>
+        <tr><th>Dimensions</th><td>55mm x 38mm x 19mm</td></tr>
+        <tr><th>Current Sensing</th><td>Yes</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM, DSHOT300</td></tr>
+        <tr><th>Waterproof Rating</th><td>IP54</td></tr>
+        <tr><th>Max Operating Temperature</th><td>NA</td></tr>
+
+    </table>
+  </div>
+
+  <div class="product-card">
+    <h3>7. RD D-Pro ESC 40A</h3>
+    <p>It is a simple and reliable ESC for beginner and basic drone projects. A reliable 40A ESC designed for small to medium drones, offering stable and safe motor control.</p>
+    <img src="images/7.png" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>2S - 6S </td></tr>
+        <tr><th>Continuous Current</th><td>40A</td></tr>
+        <tr><th>Control Algorithm</th><td>FOC</td></tr>
+        <tr><th>Weight</th><td>32g</td></tr>
+        <tr><th>Dimensions</th><td>26.77mm x 57mm</td></tr>
+        <tr><th>Current Sensing</th><td>Yes</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM, DSHOT300</td></tr>
+        <tr><th>Waterproof Rating</th><td>NA</td></tr>
+        <tr><th>Max Operating Temperature</th><td>70°C</td></tr>
+
+    </table>
+  </div>
+
+  <div class="product-card">
+    <h3>8. RD S-Series ESC 25A</h3>
+    <p>A basic ESC used for small motors and beginner projects.It is a compact 25A ESC designed for small drones, offering simple, efficient, and reliable motor control.”</p>
+    <img src="images/8.png" alt="ESC">
+    <h2>Technical Specifications</h2>
+    <table>
+        <tr><th>Voltage Range</th><td>4S - 6S</td></tr>
+        <tr><th>Continuous Current</th><td>25A</td></tr>
+        <tr><th>Control Algorithm</th><td>NA</td></tr>
+        <tr><th>Weight</th><td>25g</td></tr>
+        <tr><th>Dimensions</th><td>71mm x 17mm x 14mm</td></tr>
+        <tr><th>Current Sensing</th><td>No</td></tr>
+        <tr><th>Communication Protocols</th><td>PWM, DSHOT300</td></tr>
+        <tr><th>Waterproof Rating</th><td>NA</td></tr>
+        <tr><th>Max Operating Temperature</th><td>70°C</td></tr>
+
+    </table>
+  </div>
+</div>
+<script>
+const slider = document.getElementById("slider");
+
+// Move Right
+function nextSlide() {
+  slider.scrollBy({
+    left: 270,
+    behavior: "smooth"
+  });
+}
+
+// Move Left
+function prevSlide() {
+  slider.scrollBy({
+    left: -280,
+    behavior: "smooth"
+  });
+}
+
+// Auto Slide
+let auto = setInterval(() => {
+  if (slider.scrollLeft + slider.clientWidth >= slider.scrollWidth) {
+    slider.scrollTo({ left: 0, behavior: "smooth" });
+  } else {
+    nextSlide();
+  }
+}, 3000);
+
+// Stop auto when clicking buttons
+function stopAuto() {
+  clearInterval(auto);
+}
+
+document.querySelectorAll(".nav-btn").forEach(btn => {
+  btn.addEventListener("click", stopAuto);
+});
+</script>
+
+</body>
+</html>
